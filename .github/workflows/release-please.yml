@@ -10,7 +10,7 @@ on:
 jobs:
   release-please:
     name: 📋 Release Please
-    uses: netresearch/.github/.github/workflows/release-please.yml@main
+    uses: lufox-digital/.github/.github/workflows/release-please.yml@main
     permissions:
       contents: write
       pull-requests: write

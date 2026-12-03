@@ -24,7 +24,7 @@ jobs:
   auto-merge:
     # Union of the called workflow's job permissions (auto-merge declares
     # contents: write + pull-requests: write).
-    uses: netresearch/.github/.github/workflows/auto-merge-deps.yml@main
+    uses: lufox-digital/.github/.github/workflows/auto-merge-deps.yml@main
     permissions:
       contents: write
       pull-requests: write
