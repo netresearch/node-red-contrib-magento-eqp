@@ -5,7 +5,7 @@
 	"main": "dist/index.js",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/netresearch/node-red-contrib-magento-eqp.git"
+		"url": "https://github.com/lufox-digital/node-red-contrib-magento-eqp.git"
 	},
 	"author": "DevMiner <devminer@devminer.xyz>",
 	"license": "MIT",

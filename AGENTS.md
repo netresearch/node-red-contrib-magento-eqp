@@ -23,7 +23,7 @@
 
 | Package                                                                            | Dep spec | API surface used                                                                               |
 | ---------------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------------------------------- |
-| [`@netresearch/node-magento-eqp`](https://github.com/netresearch/node-magento-eqp) | `^5.0.0` | `EQP` class, `HttpError`, `EQPStatusUpdateEvent`, `MalwareScanCompleteEvent`, callback service |
+| [`@netresearch/node-magento-eqp`](https://github.com/lufox-digital/node-magento-eqp) | `^5.0.0` | `EQP` class, `HttpError`, `EQPStatusUpdateEvent`, `MalwareScanCompleteEvent`, callback service |
 
 ## Commands
 
